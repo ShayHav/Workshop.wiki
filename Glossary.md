@@ -15,3 +15,7 @@
 14.  **Inventory**– Contains the amount of each product the shop has.
 15.  **Notification**– A message which can be sent to one or more users. The message can be sent either immediately or delayed until the user is 
      logged in.
+16.  **discount policy**- discount policy can be applied for each product individually or as total discount in shop. such discount can be bundle 
+     discounts, percentage discount etc. 
+17.  **purchase policy**- all the relevant rules applied for certain product. for example who is allowed to buy the product, how to buy - regular 
+     purchase, bid etc.    
