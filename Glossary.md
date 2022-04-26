@@ -1,4 +1,4 @@
-1.   **Market **– Refers to the system.
+1.   **Market**– Refers to the system.
 2.   **Guest User** - A user which is not a member in the system. 
 3.   **Member User** – A user which is a member in the system, with a unique identifier and password (username\ID).  
 4.   **Shop manager** – A member user which has unique permissions for a specific shop in the system.
@@ -11,7 +11,7 @@
 11.  **Invoice\receipt\User’s Purchase** – Shows a user’s receipt of a successful transaction with a shop in the system. The following information must 
      be included: Shop’s name, information of the products which were purchased, total price.
 12.  **Shop’s Purchases** – All User’s purchases which has the shop’s unique identifier.
-13.  **Supplier **– External service of the system which is responsible to deliver the product to the User which bought it.
-14.  **Inventory **– Contains the amount of each product the shop has.
-15.  **Notification **– A message which can be sent to one or more users. The message can be sent either immediately or delayed until the user is 
+13.  **Supplier**– External service of the system which is responsible to deliver the product to the User which bought it.
+14.  **Inventory**– Contains the amount of each product the shop has.
+15.  **Notification**– A message which can be sent to one or more users. The message can be sent either immediately or delayed until the user is 
      logged in.
