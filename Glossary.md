@@ -1,11 +1,11 @@
 **Glossary:**
 1.**Market **– Refers to the system.
-2.**Guest User** - A user which is not a member in the system. See ‘מבקר אורח’ in general requirements file.
-3.**Member User** – A user which is a member in the system, with a unique identifier and password (username\ID).  See ‘מבקר-מנוי’ in general requirements file.
-4.**Shop manager** – A member user which has unique permissions for a specific shop in the system. See ‘מבקר-מנוי שהינו מנהל חנות’ in the general requirements file.
-5.**Shop Owner** – A member user which owns a shop in the system. See ‘מבקר מנוי שהינו בעל חנות’ in the general requirements file.
-6.**Shop founder** – A shop owner which has created a shop in the system. See ‘מבקר-מנוי שהינו מייסד חנות’ in the general requirements file.
-7.**System Manager** – A member user which has unique permissions with the system. See ‘מבקר-מנוי שהינו מנהל מערכת’ in the general requirements file.
+2.**Guest User** - A user which is not a member in the system. 
+3.**Member User** – A user which is a member in the system, with a unique identifier and password (username\ID).  
+4.**Shop manager** – A member user which has unique permissions for a specific shop in the system.
+5.**Shop Owner** – A member user which owns a shop in the system.
+6.**Shop founder** – A shop owner which has created a shop in the system.
+7.**System Manager** – A member user which has unique permissions with the system. 
 8.**Officials\Shop’s official** – Shop owner, shop founder or shop manager which is associated with the given shop.
 9.**Shop** – Created by a member user in the system. Has a unique identifier. Products can be added to the shop.  
 10.**Shopping Cart\User’s Cart** – The user’s list of products which he’d like to purchase. 
