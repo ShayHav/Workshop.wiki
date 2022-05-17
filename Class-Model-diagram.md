@@ -1,4 +1,4 @@
 ### Class Diagram - still needs to be updated
 
-![Class model](https://user-images.githubusercontent.com/62591554/168162131-39ee994e-2108-45c0-8b41-aa7848c2cede.png)
+![image](https://user-images.githubusercontent.com/62909311/168762898-231afabc-f8c5-4a48-8164-186215b5c200.png)
 
