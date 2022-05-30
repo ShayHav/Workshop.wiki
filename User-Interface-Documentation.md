@@ -4,4 +4,5 @@
 
 ## UI Manual
 
-[GUI documentation.pdf](https://github.com/ShayHav/Workshop/files/8710687/GUI.documentation.pdf)
+[GUI documentation.pdf](https://github.com/ShayHav/Workshop/files/8799703/GUI.documentation.pdf)
+
