@@ -19,3 +19,9 @@
      discounts, percentage discount etc. 
 17.  **purchase policy**- all the relevant rules applied for certain product. for example who is allowed to buy the product, how to buy - regular 
      purchase, bid etc.    
+ **Load and Stress testing**
+18.  **SLA**- a contract between your business and your IT supplier. The SLA outlines acceptable levels of service as well as compensation 
+     you would receive if the supplier fails to provide those services.
+19.  **SLO**- a Service Level Objective (SLO) serves as a benchmark for indicators, parameters, or metrics defined with specific service level targets. 
+     The objectives may be an optimal range or a specific value for each service function or process that constitutes a cloud service.
+20.  **SLI**- an SLI (service level indicator) measures compliance with an SLO (service level objective).
