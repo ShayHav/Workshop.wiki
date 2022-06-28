@@ -1,5 +1,6 @@
 ### Architecture Diagram 
 
 
-![workshop-architectureModel drawio](https://user-images.githubusercontent.com/62591554/175771316-72ca8356-e1c2-4b99-9799-db2eb8b56d18.png)
+
+![arci](https://user-images.githubusercontent.com/62909311/176158013-b2a51401-82e7-4b23-84dd-94e2e65b9418.png)
 
